@@ -1,0 +1,48 @@
+/* Indonesia in Numbers: a plain national statistics portal. System fonts only. */
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #1a1a1a; background: #f4f6f8; line-height: 1.5; }
+header { background: #0b3d6e; color: #fff; padding: 14px 20px; display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: baseline; }
+header .brand { color: #fff; font-weight: 700; font-size: 20px; text-decoration: none; }
+header .brand span { color: #ff5a5a; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+nav a { color: #cfe0f0; text-decoration: none; padding: 2px 0; }
+nav a:hover { color: #fff; text-decoration: underline; }
+nav a[aria-current="page"] { color: #fff; font-weight: 700; border-bottom: 2px solid #c8102e; }
+main { max-width: 1100px; margin: 0 auto; padding: 24px 20px 40px; }
+h1 { font-size: 30px; margin: 0 0 8px; color: #0b3d6e; }
+h2 { font-size: 20px; margin: 0 0 12px; color: #0b3d6e; }
+.lede { font-size: 17px; color: #33414f; max-width: 720px; margin: 0 0 24px; }
+section { background: #fff; border: 1px solid #dfe5ec; border-radius: 8px; padding: 18px 20px; margin-bottom: 20px; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 20px; }
+.card { background: #fff; border: 1px solid #dfe5ec; border-top: 4px solid #c8102e; border-radius: 8px; padding: 14px 16px; }
+.card-label { font-size: 13px; color: #5a6b7c; text-transform: uppercase; letter-spacing: 0.04em; }
+.card-value { font-size: 26px; font-weight: 700; color: #0b3d6e; margin: 4px 0 2px; }
+.card-note { font-size: 13px; color: #5a6b7c; }
+.charts { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.chart { width: 100%; display: block; }
+.chart.tall { height: 320px; }
+.caption { font-size: 13px; color: #5a6b7c; margin: 8px 0 0; }
+.links { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.link-card { background: #0b3d6e; color: #fff; border-radius: 8px; padding: 16px; text-decoration: none; display: block; }
+.link-card strong { display: block; font-size: 17px; margin-bottom: 4px; }
+.link-card span { color: #cfe0f0; font-size: 13px; }
+.link-card:hover { background: #0e4d8a; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-bottom: 12px; }
+.controls label { font-weight: 600; font-size: 14px; }
+.controls input, .controls select { font: inherit; padding: 6px 8px; border: 1px solid #b9c4d0; border-radius: 6px; margin-left: 6px; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e3e8ee; }
+th { color: #0b3d6e; border-bottom: 2px solid #0b3d6e; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tbody tr:hover { background: #f4f6f8; }
+footer { background: #0b3d6e; color: #cfe0f0; padding: 18px 20px; font-size: 13px; }
+footer .wrap { max-width: 1100px; margin: 0 auto; }
+footer strong { color: #fff; }
+@media (max-width: 720px) {
+  .cards { grid-template-columns: 1fr 1fr; }
+  .charts { grid-template-columns: 1fr; }
+  .links { grid-template-columns: 1fr 1fr; }
+  h1 { font-size: 24px; }
+  .card-value { font-size: 21px; }
+}
